@@ -1,0 +1,40 @@
+<!-- WarpIN installation script for the OS/2 emoji font package. -->
+<WARPIN>
+<HEAD>
+<PCK INDEX="1"
+      PACKAGEID="DC6AP\EmojiFonts\1\0\0"
+      TARGET="C:\PSFONTS"
+      SELECT
+      TITLE="Noto Sans and Emoji Fonts 1.0.0"
+      >Noto Sans UI font and Noto Color Emoji for Qt applications on OS/2.</PCK>
+</HEAD>
+<BODY>
+<PAGE INDEX="1" TYPE="TEXT">
+<NEXTBUTTON TARGET="2">~Next</NEXTBUTTON>
+<TEXT>
+Qt on OS/2 loads TrueType fonts from C:\PSFONTS. OS/2 system fonts have no
+emoji glyphs and use a serif UI face. This package installs Noto Sans
+(Regular and Bold) and Noto Color Emoji there for all Qt applications.
+</TEXT>
+</PAGE>
+<PAGE INDEX="2" TYPE="README">
+<NEXTBUTTON TARGET="3">~I agree</NEXTBUTTON>
+<TEXT>
+Please read the font license before installing.
+</TEXT>
+<README>
+Noto Color Emoji is Copyright 2022 Google Inc. and is distributed under the
+SIL Open Font License, Version 1.1. The full license text is available at
+https://openfontlicense.org/open-font-license-official-text/
+</README>
+</PAGE>
+<PAGE INDEX="3" TYPE="TEXT">
+<NEXTBUTTON TARGET="0">I~nstall</NEXTBUTTON>
+<TEXT>
+Press Install to copy the fonts into C:\PSFONTS. Restart Qt
+applications afterwards so they pick up the new fonts. Note that an
+application must explicitly select Noto Sans as its UI font.
+</TEXT>
+</PAGE>
+</BODY>
+</WARPIN>

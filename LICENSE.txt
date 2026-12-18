@@ -1,0 +1,18 @@
+Noto Color Emoji
+================
+
+Copyright 2022 Google Inc.
+
+This font is licensed under the SIL Open Font License, Version 1.1.
+The full license text is available at:
+
+  https://openfontlicense.org/open-font-license-official-text/
+
+Vacuum ships this font as an application-local asset under
+resources/fonts/. It is NOT installed into any system font directory.
+On OS/2 the Qt font database otherwise only scans C:/PSFONTS, which has
+no emoji coverage, so emoji codepoints render as missing glyphs. The
+loader in src/utils/emoji_font_loader.cpp registers this font with
+QFontDatabase::addApplicationFont() at startup.
+
+Upstream project: https://github.com/notofonts/noto-emoji
